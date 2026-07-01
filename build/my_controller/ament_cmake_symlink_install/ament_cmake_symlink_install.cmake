@@ -321,14 +321,14 @@ ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FIL
 # install(FILES "/home/junguk/target_ws/build/my_controller/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/my_controller" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
 ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FILES "/home/junguk/target_ws/build/my_controller/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/my_controller" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
 
-# install(FILES "/opt/ros/humble/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/my_controller/environment")
-ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FILES "/opt/ros/humble/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/my_controller/environment")
+# install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/my_controller/environment")
+ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/my_controller/environment")
 
 # install(FILES "/home/junguk/target_ws/build/my_controller/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/my_controller/environment")
 ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FILES "/home/junguk/target_ws/build/my_controller/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/my_controller/environment")
 
-# install(FILES "/opt/ros/humble/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/my_controller/environment")
-ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FILES "/opt/ros/humble/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/my_controller/environment")
+# install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/my_controller/environment")
+ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/my_controller/environment")
 
 # install(FILES "/home/junguk/target_ws/build/my_controller/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/my_controller/environment")
 ament_cmake_symlink_install_files("/home/junguk/target_ws/src/my_controller" FILES "/home/junguk/target_ws/build/my_controller/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/my_controller/environment")

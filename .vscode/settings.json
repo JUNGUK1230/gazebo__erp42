@@ -1,0 +1,13 @@
+{
+    "cmake.sourceDirectory": "/home/junguk/target_ws/src/my_controller",
+    "chat.tools.terminal.autoApprove": {
+        "/^apt-cache search gazebo11 \\| sed -n '1,40p'$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python3 -m py_compile /home/junguk/target_ws/src/my_robot_description/launch/master\\.launch\\.py /home/junguk/target_ws/src/my_robot_description/launch/spawn_robot\\.launch\\.py /home/junguk/target_ws/src/my_robot_description/scripts/path_publisher\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

@@ -1,0 +1,253 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="track">
+    <physics name="default_physics" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <light name="sun" type="directional">
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>1 1 1 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -1</direction>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="ground_link">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>200 200 0.1</size>
+            </box>
+          </geometry>
+          <pose>0 0 -0.05 0 0 0</pose>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>200 200 0.1</size>
+            </box>
+          </geometry>
+          <pose>0 0 -0.05 0 0 0</pose>
+          <material>
+            <diffuse>0.55 0.55 0.55 1</diffuse>
+            <ambient>0.55 0.55 0.55 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="cone_1">
+      <static>true</static>
+      <pose>2 1.5 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>1 0.4 0 1</diffuse>
+            <ambient>1 0.4 0 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="cone_2">
+      <static>true</static>
+      <pose>4 1.5 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>1 0.4 0 1</diffuse>
+            <ambient>1 0.4 0 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="cone_3">
+      <static>true</static>
+      <pose>6 2.0 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>1 0.4 0 1</diffuse>
+            <ambient>1 0.4 0 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="cone_4">
+      <static>true</static>
+      <pose>8 3.0 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>1 0.4 0 1</diffuse>
+            <ambient>1 0.4 0 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="cone_5">
+      <static>true</static>
+      <pose>10 3.5 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>1 0.4 0 1</diffuse>
+            <ambient>1 0.4 0 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="cone_6">
+      <static>true</static>
+      <pose>12 3.0 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>1 0.4 0 1</diffuse>
+            <ambient>1 0.4 0 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="cone_7">
+      <static>true</static>
+      <pose>14 1.5 0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.15</radius>
+              <length>0.4</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <diffuse>1 0.4 0 1</diffuse>
+            <ambient>1 0.4 0 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf><?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="s_curve_track">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <include><uri>model://construction_cone</uri><name>L1</name><pose>2 1.5 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>L2</name><pose>4 1.5 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>L3</name><pose>6 2.0 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>L4</name><pose>8 3.0 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>L5</name><pose>10 3.5 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>L6</name><pose>12 3.0 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>L7</name><pose>14 1.5 0 0 0 0</pose></include>
+
+    <include><uri>model://construction_cone</uri><name>R1</name><pose>2 -1.5 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>R2</name><pose>4 -1.5 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>R3</name><pose>6 -1.0 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>R4</name><pose>8 0.0 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>R5</name><pose>10 0.5 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>R6</name><pose>12 0.0 0 0 0 0</pose></include>
+    <include><uri>model://construction_cone</uri><name>R7</name><pose>14 -1.5 0 0 0 0</pose></include>
+  </world>
+</sdf>

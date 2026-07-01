@@ -1,33 +1,65 @@
-import os
 from launch import LaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
 from launch_ros.actions import Node
+from launch_ros.substitutions import FindPackageShare
 
 def generate_launch_description():
-    # 패키지를 찾지 않고, URDF 파일이 있는 절대 경로를 직접 입력합니다.
-    urdf_file_path = '/home/junguk/target_ws/src/my_robot_description/urdf/my_robot.urdf'
-    
-    with open(urdf_file_path, 'r') as infp:
-        robot_desc = infp.read()
+    world = LaunchConfiguration('world')
+    model_name = LaunchConfiguration('model_name')
+    x = LaunchConfiguration('x')
+    y = LaunchConfiguration('y')
+    z = LaunchConfiguration('z')
+    roll = LaunchConfiguration('roll')
+    pitch = LaunchConfiguration('pitch')
+    yaw = LaunchConfiguration('yaw')
 
-    # 1. robot_state_publisher 노드
-    rsp_node = Node(
-        package='robot_state_publisher',
-        executable='robot_state_publisher',
-        output='screen',
-        parameters=[{'robot_description': robot_desc}]
+    model_file = PathJoinSubstitution([
+        FindPackageShare('my_robot_description'),
+        'models',
+        'erp42',
+        'model.sdf',
+    ])
+
+    declare_world = DeclareLaunchArgument(
+        'world', default_value='track', description='Gazebo Sim world name'
     )
+    declare_model_name = DeclareLaunchArgument(
+        'model_name', default_value='erp42', description='Spawned model name'
+    )
+    declare_x = DeclareLaunchArgument('x', default_value='0.0')
+    declare_y = DeclareLaunchArgument('y', default_value='0.0')
+    declare_z = DeclareLaunchArgument('z', default_value='0.5')
+    declare_roll = DeclareLaunchArgument('roll', default_value='0.0')
+    declare_pitch = DeclareLaunchArgument('pitch', default_value='0.0')
+    declare_yaw = DeclareLaunchArgument('yaw', default_value='0.0')
 
-    # 2. 가제보 로봇 소환 노드
     spawn_node = Node(
-        package='gazebo_ros',
-        executable='spawn_entity.py',
-        arguments=['-topic', 'robot_description', 
-                   '-entity', 'erp42',
-                   '-z', '0.5'],
-        output='screen'
+        package='ros_gz_sim',
+        executable='create',
+        output='screen',
+        parameters=[{
+            'world': world,
+            'file': model_file,
+            'name': model_name,
+            'allow_renaming': False,
+            'x': x,
+            'y': y,
+            'z': z,
+            'R': roll,
+            'P': pitch,
+            'Y': yaw,
+        }],
     )
 
     return LaunchDescription([
-        rsp_node,
+        declare_world,
+        declare_model_name,
+        declare_x,
+        declare_y,
+        declare_z,
+        declare_roll,
+        declare_pitch,
+        declare_yaw,
         spawn_node
     ])
